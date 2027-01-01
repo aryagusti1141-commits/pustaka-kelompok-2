@@ -1,6 +1,6 @@
 # Pustaka · Pengurutan dan Pencarian Tahun Terbit Buku
 
-**[Buka simulasi Pustaka ↗](https://aryagusti1141-commits.github.io/pustaka-kelompok-2/)** · [Lihat kode Java](DataGenerator.java) · [Lihat algoritma web](pustaka.js)
+**[Buka simulasi Pustaka ↗](https://aryagusti1141-commits.github.io/pustaka-kelompok-2/)** · [Unduh proyek IntelliJ (.zip)](https://aryagusti1141-commits.github.io/pustaka-kelompok-2/Pustaka-IntelliJ.zip) · [Lihat kode Java](source%20code/src/DataGenerator.java) · [Lihat algoritma web](pustaka.js)
 
 Berapa banyak buku yang perlu diperiksa untuk menemukan satu tahun terbit? Saat mencari **2010** pada 100 data terurut, Linear Search memeriksa 47 elemen dan Fibonacci Search hanya 5. Keduanya menemukan tahun yang sama di indeks 46.
 
@@ -58,11 +58,15 @@ Gunakan **Hasil Java** saat membahas angka laporan. Java mengukur durasi setelah
 
 ### Aplikasi web
 
-Pilih **Code → Download ZIP** di GitHub. Ekstrak seluruh isi ZIP, lalu buka [index.html](index.html) di browser. Biarkan [pustaka.js](pustaka.js) dan [DataGenerator.java](DataGenerator.java) dalam folder yang sama. Simulasi dapat berjalan tanpa server atau koneksi internet.
+Pilih **Code → Download ZIP** di GitHub. Ekstrak seluruh isi ZIP, lalu buka [index.html](index.html) di browser. Biarkan `index.html`, [pustaka.js](pustaka.js), dan `Pustaka-IntelliJ.zip` dalam folder yang sama. Simulasi dapat berjalan tanpa server atau koneksi internet.
 
 ### Program Java
 
-Di IntelliJ IDEA, gunakan proyek dengan JDK 27. Letakkan [DataGenerator.java](DataGenerator.java) di folder `src` dan jalankan metode `main`. Dari terminal, buka folder yang berisi file Java lalu jalankan perintah berikut.
+1. Klik **Proyek IntelliJ (.zip)** di website dan ekstrak ZIP. Jika sudah mengunduh seluruh repositori, gunakan folder [source code](source%20code/) di dalamnya.
+2. Di IntelliJ IDEA, pilih **File → Open** dan buka folder `source code` yang berisi `.idea`, `source code.iml`, dan `src`. Pilih JDK 27 jika diminta.
+3. Buka [src/DataGenerator.java](source%20code/src/DataGenerator.java) dan klik segitiga hijau di samping metode `main`.
+
+Untuk menjalankan program lewat terminal, buka folder `source code/src` dan gunakan perintah berikut.
 
 ```sh
 javac -encoding UTF-8 DataGenerator.java
